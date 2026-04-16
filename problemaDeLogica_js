@@ -1,0 +1,17 @@
+// Uma questão interessante é:
+// se a idade na variável for 19, o que acontece? Porque 19 é maior ou igual a 18,
+// mas também é maior ou igual a 17.
+//  O que ocorrerá nesse código?
+
+const idade = 19;
+
+if (idade >= 18) {
+  console.log("pode dirigir");
+} else if (idade >= 17) {
+  console.log("pode procurar a auto escola");
+} else {
+  console.log("abaixo da idade mínima");
+}
+//Como essa condição já é verdadeira, o JavaScript:
+// executa console.log("pode dirigir")
+// ignora completamente os próximos blocos (else if e else)
